@@ -1,0 +1,22 @@
+# Exclude Practice 2 (separate assignment) and archive zips
+P2_20222518_DoQuangHa/
+Bai_Thuc_Hanh_2_FPGA20261.pdf
+*.zip
+
+# Quartus II build/cache artifacts
+**/db/
+**/incremental_db/
+**/simulation/modelsim/
+**/simulation/qsim/
+*.qws
+*.done
+*.bak
+*.orig
+*.tmp
+~$*
+
+# ModelSim compiled work libraries and waveform logs
+**/work/
+*.wlf
+transcript
+vsim.dbg

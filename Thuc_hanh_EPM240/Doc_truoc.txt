@@ -1,0 +1,29 @@
+THỰC HÀNH ĐỒNG HỒ EPM240 • ModelSim
+Giải nén riêng, mở một phiên ModelSim mới, đóng mô phỏng cũ trước khi làm.
+Nếu giải nén ở D:/FPGA thì nhập trong Transcript
+cd D:/FPGA/Thuc_hanh_EPM240
+do hoc.do
+
+Bài đầu so sánh ba bản timebase dùng cùng clock 20 ns. Nhả reset ở 40 ns.
+Quan sát tick5, tick10, tick20. Xung đầu dự kiến ở 130, 230, 430 ns.
+Cả ba cùng lên tại 430 và 830 ns. Dự kiến hiện COMPARE 5/10/20 PASSED.
+Muốn tập thay tham số, sửa bản sao simulation/tb_compare.vhd, đổi 5 thành 8
+ở cả generic của u5 và lời gọi check_tick(tick5,5,k), chạy lại do hoc.do
+sau khi quit -sim. Tên tick5 là nhãn cũ. Khi N=8, xung đầu ở 190 ns.
+Nếu chỉ đổi generic, phép kiểm tra sẽ báo thiếu xung ở cạnh 5.
+
+Sau bài đầu, gõ từng dòng dưới đây riêng biệt để chuyển bài.
+bai tb_timebase 500 ns
+bai tb_buttons 500 ms
+bai tb_stopwatch 100 us
+bai tb_sevenseg_driver 100 us
+bai tb_system_sevenseg 3500 ms
+
+Đọc Transcript và tìm các assertion ERROR nếu có. Không dùng run -all vì clock chạy liên tục.
+Bài hệ thống nhấn SEC hai lần, MODE, START, chờ về 00:00, reset, đếm tiến và dừng.
+Testbench này dùng phím active-high, nhấn 5 ms, chống dội 3 ms, clock 10 kHz.
+Nếu tăng chống dội lên 20 ms, thử dự đoán lỗi. Sau đó tăng cả thời gian giữ và nhả
+trong procedure press lên 30 ms. Khi thử active-low, đảo cả mức nghỉ và nhấn.
+Chỉ dùng cho mô phỏng. Không chép vào project Quartus và không nạp các testbench.
+Các file nguồn và 5 testbench từ ZIP được giữ nguyên. tb_compare và hoc.do là bài bổ sung.
+Chưa chạy bằng ModelSim. Bảng CSV là dự đoán theo chu kỳ, không phải log từ ModelSim.

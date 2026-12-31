@@ -1,0 +1,817 @@
+Fitter report for stopwatch_hw
+Tue Dec 22 11:17:51 2026
+Quartus II 64-Bit Version 14.0.0 Build 200 06/17/2014 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Fitter Summary
+  3. Fitter Settings
+  4. Parallel Compilation
+  5. Fitter Resource Usage Summary
+  6. Input Pins
+  7. Output Pins
+  8. I/O Bank Usage
+  9. All Package Pins
+ 10. Output Pin Default Load For Reported TCO
+ 11. Fitter Resource Utilization by Entity
+ 12. Delay Chain Summary
+ 13. Control Signals
+ 14. Global & Other Fast Signals
+ 15. Non-Global High Fan-Out Signals
+ 16. Fitter Device Options
+ 17. Fitter Messages
+ 18. Fitter Suppressed Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2014 Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus II License Agreement,
+the Altera MegaCore Function License Agreement, or other 
+applicable license agreement, including, without limitation, 
+that your use is for the sole purpose of programming logic 
+devices manufactured by Altera and sold by Altera or its 
+authorized distributors.  Please refer to the applicable 
+agreement for further details.
+
+
+
++------------------------------------------------------------------------+
+; Fitter Summary                                                         ;
++---------------------------+--------------------------------------------+
+; Fitter Status             ; Failed - Tue Dec 22 11:17:51 2026          ;
+; Quartus II 64-Bit Version ; 14.0.0 Build 200 06/17/2014 SJ Web Edition ;
+; Revision Name             ; stopwatch_hw                               ;
+; Top-level Entity Name     ; stopwatch_hw                               ;
+; Family                    ; MAX II                                     ;
+; Device                    ; EPM240T100C5                               ;
+; Timing Models             ; Final                                      ;
+; Total logic elements      ; 243 / 240 ( 101 % )                        ;
+; Total pins                ; 18 / 80 ( 23 % )                           ;
+; Total virtual pins        ; 0                                          ;
+; UFM blocks                ; 0 / 1 ( 0 % )                              ;
++---------------------------+--------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------+
+; Fitter Settings                                                                                                                              ;
++----------------------------------------------------------------------------+--------------------------------+--------------------------------+
+; Option                                                                     ; Setting                        ; Default Value                  ;
++----------------------------------------------------------------------------+--------------------------------+--------------------------------+
+; Device                                                                     ; EPM240T100C5                   ;                                ;
+; Minimum Core Junction Temperature                                          ; 0                              ;                                ;
+; Maximum Core Junction Temperature                                          ; 85                             ;                                ;
+; Fit Attempts to Skip                                                       ; 0                              ; 0.0                            ;
+; Device I/O Standard                                                        ; 3.3-V LVTTL                    ;                                ;
+; Use smart compilation                                                      ; Off                            ; Off                            ;
+; Enable parallel Assembler and TimeQuest Timing Analyzer during compilation ; On                             ; On                             ;
+; Enable compact report table                                                ; Off                            ; Off                            ;
+; Router Timing Optimization Level                                           ; Normal                         ; Normal                         ;
+; Placement Effort Multiplier                                                ; 1.0                            ; 1.0                            ;
+; Router Effort Multiplier                                                   ; 1.0                            ; 1.0                            ;
+; Always Enable Input Buffers                                                ; Off                            ; Off                            ;
+; Optimize Hold Timing                                                       ; IO Paths and Minimum TPD Paths ; IO Paths and Minimum TPD Paths ;
+; Optimize Multi-Corner Timing                                               ; Off                            ; Off                            ;
+; Guarantee I/O Paths Have Zero Hold Time at Fast Corner                     ; On                             ; On                             ;
+; PowerPlay Power Optimization                                               ; Normal compilation             ; Normal compilation             ;
+; Optimize Timing                                                            ; Normal compilation             ; Normal compilation             ;
+; Optimize Timing for ECOs                                                   ; Off                            ; Off                            ;
+; Regenerate full fit report during ECO compiles                             ; Off                            ; Off                            ;
+; Optimize IOC Register Placement for Timing                                 ; Normal                         ; Normal                         ;
+; Limit to One Fitting Attempt                                               ; Off                            ; Off                            ;
+; Final Placement Optimizations                                              ; Automatically                  ; Automatically                  ;
+; Fitter Aggressive Routability Optimizations                                ; Automatically                  ; Automatically                  ;
+; Fitter Initial Placement Seed                                              ; 1                              ; 1                              ;
+; Slow Slew Rate                                                             ; Off                            ; Off                            ;
+; PCI I/O                                                                    ; Off                            ; Off                            ;
+; Weak Pull-Up Resistor                                                      ; Off                            ; Off                            ;
+; Enable Bus-Hold Circuitry                                                  ; Off                            ; Off                            ;
+; Auto Delay Chains                                                          ; On                             ; On                             ;
+; Auto Delay Chains for High Fanout Input Pins                               ; Off                            ; Off                            ;
+; Perform Physical Synthesis for Combinational Logic for Performance         ; Off                            ; Off                            ;
+; Perform Register Duplication for Performance                               ; Off                            ; Off                            ;
+; Perform Register Retiming for Performance                                  ; Off                            ; Off                            ;
+; Perform Asynchronous Signal Pipelining                                     ; Off                            ; Off                            ;
+; Fitter Effort                                                              ; Auto Fit                       ; Auto Fit                       ;
+; Physical Synthesis Effort Level                                            ; Normal                         ; Normal                         ;
+; Logic Cell Insertion - Logic Duplication                                   ; Auto                           ; Auto                           ;
+; Auto Register Duplication                                                  ; Auto                           ; Auto                           ;
+; Auto Global Clock                                                          ; On                             ; On                             ;
+; Auto Global Register Control Signals                                       ; On                             ; On                             ;
+; Force Fitter to Avoid Periphery Placement Warnings                         ; Off                            ; Off                            ;
++----------------------------------------------------------------------------+--------------------------------+--------------------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 4           ;
+; Maximum allowed            ; 2           ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 2           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
+;     Processor 2            ; < 0.1%      ;
+;     Processors 3-4         ;   0.0%      ;
++----------------------------+-------------+
+
+
++---------------------------------------------------+
+; Fitter Resource Usage Summary                     ;
++--------------------------------+------------------+
+; Resource                       ; Usage            ;
++--------------------------------+------------------+
+; Total logic elements           ; Not available    ;
+;                                ;                  ;
+; Total LABs                     ; Not available    ;
+; Logic elements in carry chains ; 93               ;
+; Virtual pins                   ; 0                ;
+; I/O pins                       ; 18 / 80 ( 23 % ) ;
+;     -- Clock pins              ; 0 / 4 ( 0 % )    ;
+;                                ;                  ;
+; Global signals                 ; 2                ;
+; UFM blocks                     ; 0 / 1 ( 0 % )    ;
+; Global clocks                  ; 2 / 4 ( 50 % )   ;
+; JTAGs                          ; 0 / 1 ( 0 % )    ;
+; Maximum fan-out                ; 118              ;
+; Highest non-global fan-out     ; 36               ;
+; Total fan-out                  ; 938              ;
+; Average fan-out                ; 3.59             ;
++--------------------------------+------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Input Pins                                                                                                                                                                    ;
++---------------+------------+----------+-----------------------+--------------------+--------+-----------------+----------+--------------+--------------+----------------------+
+; Name          ; Pin #      ; I/O Bank ; Combinational Fan-Out ; Registered Fan-Out ; Global ; PCI I/O Enabled ; Bus Hold ; Weak Pull Up ; I/O Standard ; Location assigned by ;
++---------------+------------+----------+-----------------------+--------------------+--------+-----------------+----------+--------------+--------------+----------------------+
+; btn_min_raw   ; Unassigned ; --       ; 1                     ; 0                  ; no     ; no              ; no       ; On           ; 3.3-V LVTTL  ; User                 ;
+; btn_mode_raw  ; Unassigned ; --       ; 1                     ; 0                  ; no     ; no              ; no       ; On           ; 3.3-V LVTTL  ; User                 ;
+; btn_reset_raw ; Unassigned ; --       ; 1                     ; 0                  ; no     ; no              ; no       ; On           ; 3.3-V LVTTL  ; User                 ;
+; btn_sec_raw   ; Unassigned ; --       ; 1                     ; 0                  ; no     ; no              ; no       ; On           ; 3.3-V LVTTL  ; User                 ;
+; btn_start_raw ; Unassigned ; --       ; 1                     ; 0                  ; no     ; no              ; no       ; On           ; 3.3-V LVTTL  ; User                 ;
+; clk           ; Unassigned ; --       ; 118                   ; 0                  ; yes    ; no              ; no       ; Off          ; 3.3-V LVTTL  ; User                 ;
++---------------+------------+----------+-----------------------+--------------------+--------+-----------------+----------+--------------+--------------+----------------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Output Pins                                                                                                                                                                                                                                                                            ;
++-------------+------------+----------+-----------------+----------------+-----------------+------------+---------------+----------+--------------+--------------+------------------+------------------------+----------------------+-------+----------------------+---------------------+
+; Name        ; Pin #      ; I/O Bank ; Output Register ; Slow Slew Rate ; PCI I/O Enabled ; Open Drain ; TRI Primitive ; Bus Hold ; Weak Pull Up ; I/O Standard ; Current Strength ; Fast Output Connection ; Location assigned by ; Load  ; Output Enable Source ; Output Enable Group ;
++-------------+------------+----------+-----------------+----------------+-----------------+------------+---------------+----------+--------------+--------------+------------------+------------------------+----------------------+-------+----------------------+---------------------+
+; digit_en[0] ; Unassigned ; --       ; no              ; no             ; no              ; no         ; no            ; no       ; Off          ; 3.3-V LVTTL  ; Default          ; no                     ; User                 ; 10 pF ; -                    ; -                   ;
+; digit_en[1] ; Unassigned ; --       ; no              ; no             ; no              ; no         ; no            ; no       ; Off          ; 3.3-V LVTTL  ; Default          ; no                     ; User                 ; 10 pF ; -                    ; -                   ;
+; digit_en[2] ; Unassigned ; --       ; no              ; no             ; no              ; no         ; no            ; no       ; Off          ; 3.3-V LVTTL  ; Default          ; no                     ; User                 ; 10 pF ; -                    ; -                   ;
+; digit_en[3] ; Unassigned ; --       ; no              ; no             ; no              ; no         ; no            ; no       ; Off          ; 3.3-V LVTTL  ; Default          ; no                     ; User                 ; 10 pF ; -                    ; -                   ;
+; seg[0]      ; Unassigned ; --       ; no              ; no             ; no              ; no         ; no            ; no       ; Off          ; 3.3-V LVTTL  ; Default          ; no                     ; User                 ; 10 pF ; -                    ; -                   ;
+; seg[1]      ; Unassigned ; --       ; no              ; no             ; no              ; no         ; no            ; no       ; Off          ; 3.3-V LVTTL  ; Default          ; no                     ; User                 ; 10 pF ; -                    ; -                   ;
+; seg[2]      ; Unassigned ; --       ; no              ; no             ; no              ; no         ; no            ; no       ; Off          ; 3.3-V LVTTL  ; Default          ; no                     ; User                 ; 10 pF ; -                    ; -                   ;
+; seg[3]      ; Unassigned ; --       ; no              ; no             ; no              ; no         ; no            ; no       ; Off          ; 3.3-V LVTTL  ; Default          ; no                     ; User                 ; 10 pF ; -                    ; -                   ;
+; seg[4]      ; Unassigned ; --       ; no              ; no             ; no              ; no         ; no            ; no       ; Off          ; 3.3-V LVTTL  ; Default          ; no                     ; User                 ; 10 pF ; -                    ; -                   ;
+; seg[5]      ; Unassigned ; --       ; no              ; no             ; no              ; no         ; no            ; no       ; Off          ; 3.3-V LVTTL  ; Default          ; no                     ; User                 ; 10 pF ; -                    ; -                   ;
+; seg[6]      ; Unassigned ; --       ; no              ; no             ; no              ; no         ; no            ; no       ; Off          ; 3.3-V LVTTL  ; Default          ; no                     ; User                 ; 10 pF ; -                    ; -                   ;
+; seg[7]      ; Unassigned ; --       ; no              ; no             ; no              ; no         ; no            ; no       ; Off          ; 3.3-V LVTTL  ; Default          ; no                     ; User                 ; 10 pF ; -                    ; -                   ;
++-------------+------------+----------+-----------------+----------------+-----------------+------------+---------------+----------+--------------+--------------+------------------+------------------------+----------------------+-------+----------------------+---------------------+
+
+
++----------------------------------------------------------+
+; I/O Bank Usage                                           ;
++----------+----------------+---------------+--------------+
+; I/O Bank ; Usage          ; VCCIO Voltage ; VREF Voltage ;
++----------+----------------+---------------+--------------+
+; 1        ; 0 / 38 ( 0 % ) ; 3.3V          ; --           ;
+; 2        ; 0 / 42 ( 0 % ) ; 3.3V          ; --           ;
+; Unknown  ; 18             ; --            ;              ;
++----------+----------------+---------------+--------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------+
+; All Package Pins                                                                                                                               ;
++----------+------------+----------+----------------+--------+--------------+-----------+------------+-----------------+----------+--------------+
+; Location ; Pad Number ; I/O Bank ; Pin Name/Usage ; Dir.   ; I/O Standard ; Voltage   ; I/O Type   ; User Assignment ; Bus Hold ; Weak Pull Up ;
++----------+------------+----------+----------------+--------+--------------+-----------+------------+-----------------+----------+--------------+
+; 1        ; 83         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 2        ; 0          ; 1        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 3        ; 1          ; 1        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 4        ; 2          ; 1        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 5        ; 3          ; 1        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 6        ; 4          ; 1        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 7        ; 5          ; 1        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 8        ; 6          ; 1        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 9        ;            ; 1        ; VCCIO1         ; power  ;              ; 3.3V      ; --         ;                 ; --       ; --           ;
+; 10       ;            ;          ; GNDIO          ; gnd    ;              ;           ; --         ;                 ; --       ; --           ;
+; 11       ;            ;          ; GNDINT         ; gnd    ;              ;           ; --         ;                 ; --       ; --           ;
+; 12       ; 7          ; 1        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 13       ;            ;          ; VCCINT         ; power  ;              ; 2.5V/3.3V ; --         ;                 ; --       ; --           ;
+; 14       ; 8          ; 1        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 15       ; 9          ; 1        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 16       ; 10         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 17       ; 11         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 18       ; 12         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 19       ; 13         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 20       ; 14         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 21       ; 15         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 22       ; 16         ; 1        ; #TMS           ; input  ;              ;           ; --         ;                 ; --       ; --           ;
+; 23       ; 17         ; 1        ; #TDI           ; input  ;              ;           ; --         ;                 ; --       ; --           ;
+; 24       ; 18         ; 1        ; #TCK           ; input  ;              ;           ; --         ;                 ; --       ; --           ;
+; 25       ; 19         ; 1        ; #TDO           ; output ;              ;           ; --         ;                 ; --       ; --           ;
+; 26       ; 20         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 27       ; 21         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 28       ; 22         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 29       ; 23         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 30       ; 24         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 31       ;            ; 1        ; VCCIO1         ; power  ;              ; 3.3V      ; --         ;                 ; --       ; --           ;
+; 32       ;            ;          ; GNDIO          ; gnd    ;              ;           ; --         ;                 ; --       ; --           ;
+; 33       ; 25         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 34       ; 26         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 35       ; 27         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 36       ; 28         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 37       ; 29         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 38       ; 30         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 39       ; 31         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 40       ; 32         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 41       ; 33         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 42       ; 34         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 43       ; 35         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 44       ; 36         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 45       ;            ; 1        ; VCCIO1         ; power  ;              ; 3.3V      ; --         ;                 ; --       ; --           ;
+; 46       ;            ;          ; GNDIO          ; gnd    ;              ;           ; --         ;                 ; --       ; --           ;
+; 47       ; 37         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 48       ; 38         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 49       ; 39         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 50       ; 40         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 51       ; 41         ; 1        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 52       ; 42         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 53       ; 43         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 54       ; 44         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 55       ; 45         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 56       ; 46         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 57       ; 47         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 58       ; 48         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 59       ;            ; 2        ; VCCIO2         ; power  ;              ; 3.3V      ; --         ;                 ; --       ; --           ;
+; 60       ;            ;          ; GNDIO          ; gnd    ;              ;           ; --         ;                 ; --       ; --           ;
+; 61       ; 49         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 62       ; 50         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 63       ;            ;          ; VCCINT         ; power  ;              ; 2.5V/3.3V ; --         ;                 ; --       ; --           ;
+; 64       ; 51         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 65       ;            ;          ; GNDINT         ; gnd    ;              ;           ; --         ;                 ; --       ; --           ;
+; 66       ; 52         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 67       ; 53         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 68       ; 54         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 69       ; 55         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 70       ; 56         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 71       ; 57         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 72       ; 58         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 73       ; 59         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 74       ; 60         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Row I/O    ;                 ; no       ; Off          ;
+; 75       ; 61         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 76       ; 62         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 77       ; 63         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 78       ; 64         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 79       ;            ;          ; GNDIO          ; gnd    ;              ;           ; --         ;                 ; --       ; --           ;
+; 80       ;            ; 2        ; VCCIO2         ; power  ;              ; 3.3V      ; --         ;                 ; --       ; --           ;
+; 81       ; 65         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 82       ; 66         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 83       ; 67         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 84       ; 68         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 85       ; 69         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 86       ; 70         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 87       ; 71         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 88       ; 72         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 89       ; 73         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 90       ; 74         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 91       ; 75         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 92       ; 76         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 93       ;            ;          ; GNDIO          ; gnd    ;              ;           ; --         ;                 ; --       ; --           ;
+; 94       ;            ; 2        ; VCCIO2         ; power  ;              ; 3.3V      ; --         ;                 ; --       ; --           ;
+; 95       ; 77         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 96       ; 78         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 97       ; 79         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 98       ; 80         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 99       ; 81         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
+; 100      ; 82         ; 2        ; RESERVED_INPUT ;        ;              ;           ; Column I/O ;                 ; no       ; Off          ;
++----------+------------+----------+----------------+--------+--------------+-----------+------------+-----------------+----------+--------------+
+Note: Pin directions (input, output or bidir) are based on device operating in user mode.
+
+
++-------------------------------------------------------------+
+; Output Pin Default Load For Reported TCO                    ;
++----------------------------+-------+------------------------+
+; I/O Standard               ; Load  ; Termination Resistance ;
++----------------------------+-------+------------------------+
+; 3.3-V LVTTL                ; 10 pF ; Not Available          ;
+; 3.3-V LVCMOS               ; 10 pF ; Not Available          ;
+; 2.5 V                      ; 10 pF ; Not Available          ;
+; 1.8 V                      ; 10 pF ; Not Available          ;
+; 1.5 V                      ; 10 pF ; Not Available          ;
+; 3.3V Schmitt Trigger Input ; 10 pF ; Not Available          ;
+; 2.5V Schmitt Trigger Input ; 10 pF ; Not Available          ;
++----------------------------+-------+------------------------+
+Note: User assignments will override these defaults. The user specified values are listed in the Output Pins and Bidir Pins tables.
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fitter Resource Utilization by Entity                                                                                                                                                                                                                             ;
++-----------------------------------+-------------+--------------+------------+------+--------------+--------------+-------------------+------------------+-----------------+------------+-----------------------------------------------------------+--------------+
+; Compilation Hierarchy Node        ; Logic Cells ; LC Registers ; UFM Blocks ; Pins ; Virtual Pins ; LUT-Only LCs ; Register-Only LCs ; LUT/Register LCs ; Carry Chain LCs ; Packed LCs ; Full Hierarchy Name                                       ; Library Name ;
++-----------------------------------+-------------+--------------+------------+------+--------------+--------------+-------------------+------------------+-----------------+------------+-----------------------------------------------------------+--------------+
+; |stopwatch_hw                     ; 243 (1)     ; 118          ; 0          ; 18   ; 0            ; 125 (0)      ; 8 (0)             ; 110 (1)          ; 93 (0)          ; 4 (0)      ; |stopwatch_hw                                             ; work         ;
+;    |stopwatch_top:DUT|            ; 242 (0)     ; 117          ; 0          ; 0    ; 0            ; 125 (0)      ; 8 (0)             ; 109 (0)          ; 93 (0)          ; 4 (0)      ; |stopwatch_hw|stopwatch_top:DUT                           ; work         ;
+;       |buttons:U_BUTTONS|         ; 70 (70)     ; 52           ; 0          ; 0    ; 0            ; 18 (18)      ; 0 (0)             ; 52 (52)          ; 36 (36)         ; 0 (0)      ; |stopwatch_hw|stopwatch_top:DUT|buttons:U_BUTTONS         ; work         ;
+;       |sevenseg_driver:U_DISPLAY| ; 65 (65)     ; 21           ; 0          ; 0    ; 0            ; 44 (44)      ; 8 (8)             ; 13 (13)          ; 19 (19)         ; 4 (4)      ; |stopwatch_hw|stopwatch_top:DUT|sevenseg_driver:U_DISPLAY ; work         ;
+;       |stopwatch_core:U_CORE|     ; 71 (71)     ; 17           ; 0          ; 0    ; 0            ; 54 (54)      ; 0 (0)             ; 17 (17)          ; 12 (12)         ; 0 (0)      ; |stopwatch_hw|stopwatch_top:DUT|stopwatch_core:U_CORE     ; work         ;
+;       |timebase:U_TIMEBASE|       ; 36 (36)     ; 27           ; 0          ; 0    ; 0            ; 9 (9)        ; 0 (0)             ; 27 (27)          ; 26 (26)         ; 0 (0)      ; |stopwatch_hw|stopwatch_top:DUT|timebase:U_TIMEBASE       ; work         ;
++-----------------------------------+-------------+--------------+------------+------+--------------+--------------+-------------------+------------------+-----------------+------------+-----------------------------------------------------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
++------------------------------------------+
+; Delay Chain Summary                      ;
++---------------+----------+---------------+
+; Name          ; Pin Type ; Pad to Core 0 ;
++---------------+----------+---------------+
+; seg[0]        ; Output   ; --            ;
+; seg[1]        ; Output   ; --            ;
+; seg[2]        ; Output   ; --            ;
+; seg[3]        ; Output   ; --            ;
+; seg[4]        ; Output   ; --            ;
+; seg[5]        ; Output   ; --            ;
+; seg[6]        ; Output   ; --            ;
+; seg[7]        ; Output   ; --            ;
+; digit_en[0]   ; Output   ; --            ;
+; digit_en[1]   ; Output   ; --            ;
+; digit_en[2]   ; Output   ; --            ;
+; digit_en[3]   ; Output   ; --            ;
+; clk           ; Input    ; 0             ;
+; btn_reset_raw ; Input    ; 0             ;
+; btn_start_raw ; Input    ; 0             ;
+; btn_mode_raw  ; Input    ; 0             ;
+; btn_min_raw   ; Input    ; 0             ;
+; btn_sec_raw   ; Input    ; 0             ;
++---------------+----------+---------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Control Signals                                                                                                                                                   ;
++-------------------------------------------------------------+------------+---------+---------------------------+--------+----------------------+------------------+
+; Name                                                        ; Location   ; Fan-Out ; Usage                     ; Global ; Global Resource Used ; Global Line Name ;
++-------------------------------------------------------------+------------+---------+---------------------------+--------+----------------------+------------------+
+; btn_reset_raw                                               ; Unassigned ; 1       ; Async. clear              ; no     ; --                   ; --               ;
+; clk                                                         ; Unassigned ; 118     ; Clock                     ; yes    ; Global Clock         ; Not Available    ;
+; reset_ready                                                 ; Unassigned ; 75      ; Async. clear, Sync. clear ; yes    ; Global Clock         ; Not Available    ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[0][1]~40 ; Unassigned ; 5       ; Sync. clear               ; no     ; --                   ; --               ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[0][1]~41 ; Unassigned ; 36      ; Clock enable, Sync. clear ; no     ; --                   ; --               ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[1][1]~42 ; Unassigned ; 5       ; Sync. clear               ; no     ; --                   ; --               ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[2][0]~43 ; Unassigned ; 5       ; Sync. clear               ; no     ; --                   ; --               ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[3][2]~44 ; Unassigned ; 5       ; Sync. clear               ; no     ; --                   ; --               ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[1]~15            ; Unassigned ; 4       ; Sync. clear               ; no     ; --                   ; --               ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[1]~19            ; Unassigned ; 4       ; Clock enable              ; no     ; --                   ; --               ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mu[1]~4             ; Unassigned ; 4       ; Clock enable              ; no     ; --                   ; --               ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|st[0]~7             ; Unassigned ; 3       ; Clock enable              ; no     ; --                   ; --               ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|su[3]~3             ; Unassigned ; 4       ; Clock enable              ; no     ; --                   ; --               ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[16]~52          ; Unassigned ; 26      ; Sync. clear               ; no     ; --                   ; --               ;
++-------------------------------------------------------------+------------+---------+---------------------------+--------+----------------------+------------------+
+
+
++------------------------------------------------------------------------------+
+; Global & Other Fast Signals                                                  ;
++-------------+------------+---------+----------------------+------------------+
+; Name        ; Location   ; Fan-Out ; Global Resource Used ; Global Line Name ;
++-------------+------------+---------+----------------------+------------------+
+; clk         ; Unassigned ; 118     ; Global Clock         ; Not Available    ;
+; reset_ready ; Unassigned ; 75      ; Global Clock         ; Not Available    ;
++-------------+------------+---------+----------------------+------------------+
+
+
++------------------------------------------------------------------------+
+; Non-Global High Fan-Out Signals                                        ;
++--------------------------------------------------------------+---------+
+; Name                                                         ; Fan-Out ;
++--------------------------------------------------------------+---------+
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[0][1]~41  ; 36      ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[16]~52           ; 26      ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[1]~12             ; 17      ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|running_reg          ; 15      ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|digit_sel[0]     ; 12      ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|digit_sel[1]     ; 12      ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mode_up_reg          ; 11      ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|Equal0~4                 ; 9       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Equal0~5         ; 9       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|digit_value[1]~1 ; 9       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|pulse_reg[0]             ; 8       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|su[0]                ; 8       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|st[2]                ; 8       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|su[3]                ; 7       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|digit_value[0]~5 ; 7       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|st[0]                ; 7       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|digit_value[2]~3 ; 7       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mu[0]                ; 6       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|su[2]                ; 6       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|su[1]                ; 6       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|st[1]                ; 6       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[3][2]~44  ; 5       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[2][0]~43  ; 5       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[1][1]~42  ; 5       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[0][1]~40  ; 5       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|pulse_reg[1]             ; 5       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|tick_1s                ; 5       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[1]~9              ; 5       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mu[3]                ; 5       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[0]                ; 5       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[1]~19             ; 4       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[1]~15             ; 4       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|su[3]~3              ; 4       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|su[3]~0              ; 4       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mu[1]~4              ; 4       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|pulse_reg[2]             ; 4       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[1]~10             ; 4       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[3]                ; 4       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[2]                ; 4       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mu[2]                ; 4       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[1]                ; 4       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mu[1]                ; 4       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|stable_pressed[3]        ; 3       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|Equal4~1                 ; 3       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|btn_sync[3]              ; 3       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|stable_pressed[2]        ; 3       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|Equal3~1                 ; 3       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|btn_sync[2]              ; 3       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|stable_pressed[1]        ; 3       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|Equal2~1                 ; 3       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|btn_sync[1]              ; 3       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|stable_pressed[0]        ; 3       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|Equal1~1                 ; 3       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|btn_sync[0]              ; 3       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|st[0]~7              ; 3       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mu[1]~5              ; 3       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|st[0]~2              ; 3       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|process_0~8          ; 3       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|process_0~4          ; 3       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|process_0~3          ; 3       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[1]~8              ; 3       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|seg[1]~3         ; 3       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[3][4]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[3][3]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[3][2]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[3][1]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[3][0]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[2][4]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[2][3]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[2][2]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[2][1]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[2][0]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[1][4]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[1][3]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[1][2]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[1][1]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[1][0]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[15]         ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[14]         ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[13]         ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[12]         ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[9]          ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[8]          ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[11]         ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[10]         ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[6]          ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[7]          ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[5]          ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[4]          ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[3]          ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[2]          ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[1]          ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[0]          ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[0][4]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[0][3]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[0][2]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[0][1]     ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[0][0]     ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|Equal0~7               ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[25]              ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[24]              ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[23]              ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[22]              ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[21]              ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[20]              ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[19]              ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[17]              ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[18]              ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[16]              ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|Equal0~4               ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[15]              ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[14]              ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[13]              ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[12]              ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[11]              ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[10]              ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[9]               ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[8]               ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[6]               ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[5]               ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[4]               ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[7]               ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[3]               ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[2]               ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[1]               ; 2       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[0]               ; 2       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[1]~14             ; 2       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[1]~13             ; 2       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|pulse_reg[3]             ; 2       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[5]    ; 2       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[6]    ; 2       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[3]    ; 2       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[7]    ; 2       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[9]    ; 2       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[8]    ; 2       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[11]   ; 2       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[12]   ; 2       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[13]   ; 2       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[15]   ; 2       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[16]   ; 2       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[17]   ; 2       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[18]   ; 2       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[0]    ; 2       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[1]    ; 2       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|st[0]~1              ; 2       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|process_0~5          ; 2       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|st[0]~0              ; 2       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|LessThan3~0          ; 2       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|process_0~2          ; 2       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|process_0~0          ; 2       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|seg[1]~4         ; 2       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Mux0~0           ; 2       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|seg[0]~1         ; 2       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|running_reg~5        ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[1]~26             ; 1       ;
+; btn_sec_raw                                                  ; 1       ;
+; btn_min_raw                                                  ; 1       ;
+; btn_mode_raw                                                 ; 1       ;
+; btn_start_raw                                                ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|btn_meta[3]              ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|btn_meta[2]              ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|btn_meta[1]              ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|btn_meta[0]              ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|Add0~19              ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[3][3]~37  ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[3][2]~35  ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|Equal4~0                 ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[3][1]~33  ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[3][0]~31  ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~92          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~90          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~87          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~85          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~82          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~80          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~77          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~75          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~72          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~70          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~67          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~65          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~62          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~60          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~57          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~55          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~52          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~50          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~47          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~45          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~42          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~40          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~37          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~35          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~32          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~30          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~27          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~25          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~22          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~20          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~15          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~12          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~10          ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~7           ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~5           ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~2           ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Add1~0           ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[2][3]~27  ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[2][2]~25  ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|Equal3~0                 ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[2][1]~23  ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[2][0]~21  ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[1][3]~17  ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[1][2]~15  ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|Equal2~0                 ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[1][1]~13  ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[1][0]~11  ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|Equal0~3                 ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[14]~29      ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[13]~27      ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[12]~25      ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|Equal0~2                 ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[9]~23       ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[8]~21       ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[11]~19      ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[10]~17      ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|Equal0~1                 ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[6]~15       ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[7]~13       ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[5]~11       ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[4]~9        ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|Equal0~0                 ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[3]~7        ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[2]~5        ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[1]~3        ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|sample_count[0]~1        ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[0][3]~7   ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[0][2]~5   ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|Equal1~0                 ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[0][1]~3   ; 1       ;
+; stopwatch_top:DUT|buttons:U_BUTTONS|debounce_count[0][0]~1   ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[24]~49           ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|Equal0~6               ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[23]~47           ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[22]~45           ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[21]~43           ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[20]~41           ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|Equal0~5               ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[19]~39           ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[17]~37           ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[18]~35           ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[16]~33           ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|Equal0~3               ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[15]~31           ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[14]~29           ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[13]~27           ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[12]~25           ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|Equal0~2               ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[11]~23           ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[10]~21           ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[9]~19            ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[8]~17            ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|Equal0~1               ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[6]~15            ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[5]~13            ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[4]~11            ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[7]~9             ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|Equal0~0               ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[3]~7             ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[2]~5             ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[1]~3             ; 1       ;
+; stopwatch_top:DUT|timebase:U_TIMEBASE|count[0]~1             ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|running_reg~3        ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|running_reg~2        ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mode_up_reg~0        ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|Add2~19              ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|Add0~12              ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|Add2~12              ; 1       ;
+; btn_reset_raw                                                ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|Add0~8               ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|Add0~6               ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|Add2~8               ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|Add2~6               ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|Add1~0               ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[1]~22             ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[1]~18             ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[1]~17             ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[1]~16             ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|su[3]~2              ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|su[3]~1              ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|Add0~2               ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|Add0~0               ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|st[0]~6              ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|st[0]~5              ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|st[0]~4              ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[1]~11             ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[2]    ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Equal0~4         ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[4]    ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Equal0~3         ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[10]   ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Equal0~2         ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|scan_count[14]   ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Equal0~1         ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|Equal0~0         ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mu[1]~3              ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mu[1]~2              ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mu[1]~1              ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|process_0~7          ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|process_0~6          ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mu[1]~0              ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|process_0~1          ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|Add2~2               ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|Add2~0               ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|digit_en[3]~3    ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|digit_en[2]~2    ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|digit_en[1]~1    ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|digit_en[0]~0    ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|seg[6]~11        ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|seg[5]~10        ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|seg[4]~9         ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|seg[3]~8         ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|seg[3]~7         ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|seg[2]~6         ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|seg[1]~5         ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|seg[0]~2         ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|seg[0]~0         ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|digit_value[0]~4 ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[2]~5              ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|digit_value[2]~2 ; 1       ;
+; stopwatch_top:DUT|stopwatch_core:U_CORE|mt[1]~3              ; 1       ;
+; stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|digit_value[1]~0 ; 1       ;
++--------------------------------------------------------------+---------+
+
+
++--------------------------------------------------------------------+
+; Fitter Device Options                                              ;
++----------------------------------------------+---------------------+
+; Option                                       ; Setting             ;
++----------------------------------------------+---------------------+
+; Enable user-supplied start-up clock (CLKUSR) ; Off                 ;
+; Enable device-wide reset (DEV_CLRn)          ; Off                 ;
+; Enable device-wide output enable (DEV_OE)    ; Off                 ;
+; Enable INIT_DONE output                      ; Off                 ;
+; Configuration scheme                         ; Passive Serial      ;
+; Reserve all unused pins                      ; As input tri-stated ;
++----------------------------------------------+---------------------+
+
+
++-----------------+
+; Fitter Messages ;
++-----------------+
+Info (11104): Parallel Compilation has detected 4 hyper-threaded processors. However, the extra hyper-threaded processors will not be used by default. Parallel Compilation will use 2 of the 2 physical processors detected instead.
+Info (119006): Selected device EPM240T100C5 for design "stopwatch_hw"
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Info (171003): Fitter is performing an Auto Fit compilation, which may decrease Fitter effort to reduce compilation time
+Warning (292013): Feature LogicLock is only available with a valid subscription license. You can purchase a software subscription to gain full access to this feature.
+Info (176444): Device migration not selected. If you intend to use device migration later, you may need to change the pin assignments as they may be incompatible with other devices
+    Info (176445): Device EPM240T100I5 is compatible
+    Info (176445): Device EPM240T100A5 is compatible
+    Info (176445): Device EPM570T100C5 is compatible
+    Info (176445): Device EPM570T100I5 is compatible
+    Info (176445): Device EPM570T100A5 is compatible
+Critical Warning (332012): Synopsys Design Constraints File file not found: 'stopwatch_hw.sdc'. A Synopsys Design Constraints File is required by the TimeQuest Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info (332144): No user constrained base clocks found in the design
+Info (332128): Timing requirements not specified -- optimizing circuit to achieve the following default global requirements
+    Info (332127): Assuming a default timing requirement
+Info (332111): Found 1 clocks
+    Info (332111):   Period   Clock Name
+    Info (332111): ======== ============
+    Info (332111):    1.000          clk
+Info (186079): Completed User Assigned Global Signals Promotion Operation
+Info (186215): Automatically promoted signal "clk" to use Global clock in PIN 12
+Info (186216): Automatically promoted some destinations of signal "reset_ready" to use Global clock
+    Info (186217): Destination "stopwatch_top:DUT|stopwatch_core:U_CORE|mu[1]" may be non-global or may not use global clock
+    Info (186217): Destination "stopwatch_top:DUT|stopwatch_core:U_CORE|su[1]" may be non-global or may not use global clock
+    Info (186217): Destination "stopwatch_top:DUT|stopwatch_core:U_CORE|st[2]" may be non-global or may not use global clock
+    Info (186217): Destination "stopwatch_top:DUT|stopwatch_core:U_CORE|mu[2]" may be non-global or may not use global clock
+    Info (186217): Destination "stopwatch_top:DUT|stopwatch_core:U_CORE|su[2]" may be non-global or may not use global clock
+    Info (186217): Destination "stopwatch_top:DUT|stopwatch_core:U_CORE|mu[0]" may be non-global or may not use global clock
+    Info (186217): Destination "stopwatch_top:DUT|stopwatch_core:U_CORE|st[0]" may be non-global or may not use global clock
+    Info (186217): Destination "stopwatch_top:DUT|stopwatch_core:U_CORE|su[0]" may be non-global or may not use global clock
+    Info (186217): Destination "stopwatch_top:DUT|sevenseg_driver:U_DISPLAY|seg[0]~0" may be non-global or may not use global clock
+    Info (186217): Destination "stopwatch_top:DUT|stopwatch_core:U_CORE|mu[3]" may be non-global or may not use global clock
+    Info (186218): Limited to 10 non-global destinations
+Info (186079): Completed Auto Global Promotion Operation
+Info (176234): Starting register packing
+Info (186468): Started processing fast register assignments
+Info (186469): Finished processing fast register assignments
+Info (176235): Finished register packing
+Info (171121): Fitter preparation operations ending: elapsed time is 00:00:03
+Info (14896): Fitter has disabled Advanced Physical Optimization because it is not supported for the current family.
+Info (170189): Fitter placement preparation operations beginning
+Error (170011): Design contains 243 blocks of type logic cell.  However, the device contains only 240 blocks.
+Warning (14714): The fitter is having difficulty fitting the design.  Try increasing the "Auto Packed Register" setting in the Fitter Settings page under "More Settings" to minimize area.
+Info (170190): Fitter placement preparation operations ending: elapsed time is 00:00:00
+Info (11888): Total time spent on timing analysis during the Fitter is 0.03 seconds.
+Error (171000): Can't fit design in device
+Info (144001): Generated suppressed messages file D:/FPGA/STOPWATCH_EPM240/quatus/output_files/stopwatch_hw.fit.smsg
+Error: Quartus II 64-Bit Fitter was unsuccessful. 2 errors, 3 warnings
+    Error: Peak virtual memory: 4981 megabytes
+    Error: Processing ended: Tue Dec 22 11:17:52 2026
+    Error: Elapsed time: 00:00:09
+    Error: Total CPU time (on all processors): 00:00:03
+
+
++----------------------------+
+; Fitter Suppressed Messages ;
++----------------------------+
+The suppressed messages can be found in D:/FPGA/STOPWATCH_EPM240/quatus/output_files/stopwatch_hw.fit.smsg.
+
+

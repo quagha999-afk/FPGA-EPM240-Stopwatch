@@ -1,0 +1,25 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Setup 'clk'
+Slack : -10.123
+TNS   : -865.217
+
+Type  : Hold 'clk'
+Slack : 1.078
+TNS   : 0.000
+
+Type  : Recovery 'clk'
+Slack : -4.389
+TNS   : -83.391
+
+Type  : Removal 'clk'
+Slack : 4.835
+TNS   : 0.000
+
+Type  : Minimum Pulse Width 'clk'
+Slack : -2.289
+TNS   : -2.289
+
+------------------------------------------------------------
